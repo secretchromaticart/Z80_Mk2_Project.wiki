@@ -7,6 +7,7 @@ A simple Z80 homebrew project: I know there are a lot of designs around, but I w
 * Memory configuration to be able to switch to all RAM (64kb)
 * Some RAM to be paged, so RAM can be expanded
 * UART
+* 8-bit Output Port driving LEDs, for debugging
 * Basic Monitor Program
 
 The plan is to allow for the possible future expansions:
